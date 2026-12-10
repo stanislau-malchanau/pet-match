@@ -6,7 +6,7 @@ lang: de
 
 # So wird Pet Match gespielt
 
-**Pet Match: Zoo Tiere Spiele ist ein Triple-Tile-Match-Spiel. Du tippst Tierblasen an, sie fliegen in eine Leiste mit 7 Feldern, drei gleiche Tiere verschwinden, und wenn das Feld leer ist, hast du gewonnen. Es gibt keinen Timer und keine Leben: Ist die Leiste voll, startest du das Level einfach neu.**
+**Tiere Puzzle Spiele: Zoo Match (Pet Match) ist ein Triple-Tile-Match-Spiel. Du tippst Tierblasen an, sie fliegen in eine Leiste mit 7 Feldern, drei gleiche Tiere verschwinden, und wenn das Feld leer ist, hast du gewonnen. Es gibt keinen Timer und keine Leben: Ist die Leiste voll, startest du das Level einfach neu.**
 
 [Pet Match im App Store laden](https://apps.apple.com/app/id6738354347)
 

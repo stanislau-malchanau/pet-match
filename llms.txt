@@ -1,4 +1,4 @@
-# Pet Match: Zoo Animal Puzzle
+# Cute Animal Games: Tile Match (Pet Match)
 
 > Free, calm triple tile match game with 13 cute animals for iPhone, iPhone Duo and iPad. Tap an animal to send it to a tray of 7 slots; three of the same animal clear; empty the board to win. Plays offline, no Wi-Fi and no account needed. No timer and no lives. 200 levels shaped like pictures (142 shapes: a cat face, a fish, an owl, a cupcake, a rocket...), every level checked by a solver and winnable without boosters; after level 200, levels 101-200 come back with new animal mixes. The first 19 levels have no ads; ads start at level 20 and can be removed with the No Ads purchase.
 

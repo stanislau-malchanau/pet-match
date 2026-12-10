@@ -1,11 +1,11 @@
 ---
-title: "How to play Pet Match: Zoo Animal Puzzle, rules and tips"
+title: "How to play Cute Animal Games: Tile Match (Pet Match), rules and tips"
 description: "Rules of Pet Match, a triple tile match game with cute animals: tap animals into a tray of 7, clear three of a kind, empty the board. Boosters, ads and tips."
 ---
 
 # How to play Pet Match
 
-**Pet Match: Zoo Animal Puzzle is a triple tile match game. You tap animal bubbles to move them into a
+**Cute Animal Games: Tile Match (Pet Match) is a triple tile match game. You tap animal bubbles to move them into a
 tray of 7 slots, three of the same animal clear, and you win when the board is empty. There is no timer
 and no lives: if the tray fills up, you simply try the level again.**
 
@@ -50,7 +50,7 @@ No Ads removes both.
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to play Pet Match: Zoo Animal Puzzle",
+  "name": "How to play Cute Animal Games: Tile Match (Pet Match)",
   "description": "Tap animals into a tray of 7, clear three of a kind and empty the board to win.",
   "step": [
     { "@type": "HowToStep", "text": "Tap an animal bubble that nothing covers to send it to the tray." },

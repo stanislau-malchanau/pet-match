@@ -1,12 +1,12 @@
 ---
-title: "Pet Match: どうぶつパズル 3マッチ"
+title: "3マッチパズル どうぶつ動物園ゲーム"
 description: "13種類のかわいい動物と遊ぶ、無料で癒やされるトリプルタイルマッチゲーム（iPhone・iPhone Duo・iPad）。絵の形をした200レベル、時間制限なし、ライフなし、全レベルクリア可能。オフラインで遊べます。"
 lang: ja
 ---
 
-# Pet Match: どうぶつパズル 3マッチ
+# 3マッチパズル どうぶつ動物園ゲーム
 
-**Pet Match: どうぶつパズル 3マッチ は、かわいい動物たちと遊ぶ、無料で癒やされるトリプルタイルマッチゲームです（iPhone・iPhone Duo・iPad対応）。動物をタップすると7マスのトレイに入り、同じ動物が3つそろうと消えます。盤面を空にすればレベルクリア。オフラインで遊べて、Wi-Fiもアカウントも不要。時間制限もライフもありません。**
+**3マッチパズル どうぶつ動物園ゲーム (Pet Match) は、かわいい動物たちと遊ぶ、無料で癒やされるトリプルタイルマッチゲームです（iPhone・iPhone Duo・iPad対応）。動物をタップすると7マスのトレイに入り、同じ動物が3つそろうと消えます。盤面を空にすればレベルクリア。オフラインで遊べて、Wi-Fiもアカウントも不要。時間制限もライフもありません。**
 
 [App StoreでPet Matchをダウンロード](https://apps.apple.com/app/id6738354347)
 
@@ -72,9 +72,10 @@ lang: ja
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Pet Match: どうぶつパズル 3マッチ",
+  "name": "3マッチパズル どうぶつ動物園ゲーム",
   "alternateName": [
     "Pet Match",
+    "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],
   "description": "13種類のかわいい動物と遊ぶ、無料で癒やされるトリプルタイルマッチゲーム（iPhone・iPhone Duo・iPad）。絵の形をした200レベル、時間制限なし、ライフなし、全レベルクリア可能。オフラインで遊べます。",

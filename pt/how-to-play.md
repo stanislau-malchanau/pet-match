@@ -6,7 +6,7 @@ lang: pt
 
 # Como jogar Pet Match
 
-**Pet Match: Jogos de Animais é um jogo de peças triple match. Você toca em bolhas de animais para levá-las a uma bandeja de 7 espaços, três animais iguais desaparecem e você vence quando o tabuleiro fica vazio. Não há tempo nem vidas: se a bandeja encher, é só recomeçar o nível.**
+**Jogos de Animais: Zoológico (Pet Match) é um jogo de peças triple match. Você toca em bolhas de animais para levá-las a uma bandeja de 7 espaços, três animais iguais desaparecem e você vence quando o tabuleiro fica vazio. Não há tempo nem vidas: se a bandeja encher, é só recomeçar o nível.**
 
 [Baixar Pet Match na App Store](https://apps.apple.com/app/id6738354347)
 
