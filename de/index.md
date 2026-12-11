@@ -1,12 +1,12 @@
 ---
-title: "Pet Match: Zoo Tiere Spiele"
+title: "Tiere Puzzle Spiele: Zoo Match"
 description: "Kostenloses, ruhiges Triple-Tile-Match-Spiel mit 13 niedlichen Tieren für iPhone, iPhone Duo und iPad. 200 Level als Bilder, ohne Timer und ohne Leben, jedes Level lösbar. Läuft offline."
 lang: de
 ---
 
-# Pet Match: Zoo Tiere Spiele
+# Tiere Puzzle Spiele: Zoo Match
 
-**Pet Match: Zoo Tiere Spiele ist ein kostenloses, ruhiges Triple-Tile-Match-Spiel mit niedlichen Tieren für iPhone, iPhone Duo und iPad. Tippe auf ein Tier, um es in eine Leiste mit 7 Feldern zu schicken; drei gleiche Tiere verschwinden. Räume das Feld leer, um das Level zu gewinnen. Das Spiel läuft offline, ohne WLAN und ohne Konto, und es hat keinen Timer und keine Leben.**
+**Tiere Puzzle Spiele: Zoo Match (Pet Match) ist ein kostenloses, ruhiges Triple-Tile-Match-Spiel mit niedlichen Tieren für iPhone, iPhone Duo und iPad. Tippe auf ein Tier, um es in eine Leiste mit 7 Feldern zu schicken; drei gleiche Tiere verschwinden. Räume das Feld leer, um das Level zu gewinnen. Das Spiel läuft offline, ohne WLAN und ohne Konto, und es hat keinen Timer und keine Leben.**
 
 [Pet Match im App Store laden](https://apps.apple.com/app/id6738354347)
 
@@ -72,9 +72,10 @@ Fragen, ein Problem oder eine Idee? Schreiben Sie an **7tam.official@gmail.com**
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Pet Match: Zoo Tiere Spiele",
+  "name": "Tiere Puzzle Spiele: Zoo Match",
   "alternateName": [
     "Pet Match",
+    "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],
   "description": "Kostenloses, ruhiges Triple-Tile-Match-Spiel mit 13 niedlichen Tieren für iPhone, iPhone Duo und iPad. 200 Level als Bilder, ohne Timer und ohne Leben, jedes Level lösbar. Läuft offline.",

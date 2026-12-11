@@ -1,7 +1,7 @@
 # Pet Match
 
 Game page, Privacy Policy, Terms of Use and support for the Pet Match iOS app
-(Pet Match: Zoo Animal Puzzle), served by GitHub Pages:
+(App Store name from version 1.0.28: Cute Animal Games: Tile Match; before: Pet Match: Zoo Animal Puzzle), served by GitHub Pages:
 
 - https://stanislau-malchanau.github.io/pet-match/ (game page with FAQ and support; the App Store Support URL)
 - https://stanislau-malchanau.github.io/pet-match/privacy

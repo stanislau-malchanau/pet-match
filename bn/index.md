@@ -1,12 +1,12 @@
 ---
-title: "Pet Match: Zoo Animal Puzzle"
+title: "Cute Animal Games: Tile Match"
 description: "iPhone, iPhone Duo ও iPad-এর জন্য ১৩টি মিষ্টি প্রাণী নিয়ে বিনামূল্যের, আরামদায়ক ট্রিপল টাইল ম্যাচ গেম। ছবির আকারের ২০০টি লেভেল, টাইমার নেই, লাইফ নেই, প্রতিটি লেভেল জেতা যায়। অফলাইনে চলে।"
 lang: bn
 ---
 
-# Pet Match: Zoo Animal Puzzle
+# Cute Animal Games: Tile Match
 
-**Pet Match: Zoo Animal Puzzle হলো iPhone, iPhone Duo ও iPad-এর জন্য মিষ্টি প্রাণীদের নিয়ে একটি বিনামূল্যের, আরামদায়ক ট্রিপল টাইল ম্যাচ গেম। কোনো প্রাণীতে ট্যাপ করলে সেটি ৭ ঘরের ট্রেতে যায়; একই রকম তিনটি প্রাণী মিলে গেলে সরে যায়। লেভেল জিততে বোর্ড খালি করুন। গেমটি অফলাইনে চলে, Wi-Fi বা অ্যাকাউন্ট লাগে না, আর এতে টাইমার বা লাইফ নেই।**
+**Cute Animal Games: Tile Match (Pet Match) হলো iPhone, iPhone Duo ও iPad-এর জন্য মিষ্টি প্রাণীদের নিয়ে একটি বিনামূল্যের, আরামদায়ক ট্রিপল টাইল ম্যাচ গেম। কোনো প্রাণীতে ট্যাপ করলে সেটি ৭ ঘরের ট্রেতে যায়; একই রকম তিনটি প্রাণী মিলে গেলে সরে যায়। লেভেল জিততে বোর্ড খালি করুন। গেমটি অফলাইনে চলে, Wi-Fi বা অ্যাকাউন্ট লাগে না, আর এতে টাইমার বা লাইফ নেই।**
 
 [App Store থেকে Pet Match ডাউনলোড করুন](https://apps.apple.com/app/id6738354347)
 
@@ -72,9 +72,10 @@ lang: bn
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Pet Match: Zoo Animal Puzzle",
+  "name": "Cute Animal Games: Tile Match",
   "alternateName": [
     "Pet Match",
+    "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],
   "description": "iPhone, iPhone Duo ও iPad-এর জন্য ১৩টি মিষ্টি প্রাণী নিয়ে বিনামূল্যের, আরামদায়ক ট্রিপল টাইল ম্যাচ গেম। ছবির আকারের ২০০টি লেভেল, টাইমার নেই, লাইফ নেই, প্রতিটি লেভেল জেতা যায়। অফলাইনে চলে।",

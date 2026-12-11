@@ -6,7 +6,7 @@ lang: fr
 
 # Comment jouer à Pet Match
 
-**Pet Match: Jeux Zoo Animaux est un jeu de tuiles triple match. Vous touchez des bulles d’animaux pour les envoyer dans une barre de 7 cases, trois animaux identiques disparaissent, et vous gagnez quand le plateau est vide. Il n’y a ni chrono ni vies : si la barre se remplit, recommencez simplement le niveau.**
+**Jeux Animaux Puzzle: Zoo Match (Pet Match) est un jeu de tuiles triple match. Vous touchez des bulles d’animaux pour les envoyer dans une barre de 7 cases, trois animaux identiques disparaissent, et vous gagnez quand le plateau est vide. Il n’y a ni chrono ni vies : si la barre se remplit, recommencez simplement le niveau.**
 
 [Télécharger Pet Match sur l’App Store](https://apps.apple.com/app/id6738354347)
 

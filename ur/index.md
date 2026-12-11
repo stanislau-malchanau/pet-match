@@ -1,14 +1,14 @@
 ---
-title: "Pet Match: Zoo Animal Puzzle"
+title: "Cute Animal Games: Tile Match"
 description: "آئی فون، iPhone Duo اور آئی پیڈ کے لیے 13 پیارے جانوروں والا مفت اور پُرسکون ٹرپل ٹائل میچ گیم۔ تصویروں کی شکل کے 200 لیولز، نہ ٹائمر نہ لائف، ہر لیول جیتا جا سکتا ہے۔ آف لائن چلتا ہے۔"
 lang: ur
 ---
 
 <div dir="rtl" markdown="1">
 
-# Pet Match: Zoo Animal Puzzle
+# Cute Animal Games: Tile Match
 
-**Pet Match: Zoo Animal Puzzle آئی فون، iPhone Duo اور آئی پیڈ کے لیے پیارے جانوروں والا ایک مفت اور پُرسکون ٹرپل ٹائل میچ گیم ہے۔ کسی جانور پر ٹیپ کریں تو وہ 7 خانوں والی ٹرے میں چلا جاتا ہے؛ تین ایک جیسے جانور ہٹ جاتے ہیں۔ لیول جیتنے کے لیے بورڈ خالی کریں۔ گیم آف لائن چلتا ہے، بغیر Wi-Fi اور بغیر اکاؤنٹ کے، اور اس میں نہ ٹائمر ہے نہ لائف۔**
+**Cute Animal Games: Tile Match (Pet Match) آئی فون، iPhone Duo اور آئی پیڈ کے لیے پیارے جانوروں والا ایک مفت اور پُرسکون ٹرپل ٹائل میچ گیم ہے۔ کسی جانور پر ٹیپ کریں تو وہ 7 خانوں والی ٹرے میں چلا جاتا ہے؛ تین ایک جیسے جانور ہٹ جاتے ہیں۔ لیول جیتنے کے لیے بورڈ خالی کریں۔ گیم آف لائن چلتا ہے، بغیر Wi-Fi اور بغیر اکاؤنٹ کے، اور اس میں نہ ٹائمر ہے نہ لائف۔**
 
 [App Store سے Pet Match ڈاؤن لوڈ کریں](https://apps.apple.com/app/id6738354347)
 
@@ -76,9 +76,10 @@ lang: ur
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Pet Match: Zoo Animal Puzzle",
+  "name": "Cute Animal Games: Tile Match",
   "alternateName": [
     "Pet Match",
+    "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],
   "description": "آئی فون، iPhone Duo اور آئی پیڈ کے لیے 13 پیارے جانوروں والا مفت اور پُرسکون ٹرپل ٹائل میچ گیم۔ تصویروں کی شکل کے 200 لیولز، نہ ٹائمر نہ لائف، ہر لیول جیتا جا سکتا ہے۔ آف لائن چلتا ہے۔",

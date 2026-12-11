@@ -1,11 +1,11 @@
 ---
-title: "Pet Match: Zoo Animal Puzzle, a cute animal tile match game"
+title: "Cute Animal Games: Tile Match (Pet Match), a calm triple tile match game"
 description: "A free, calm triple tile match puzzle with 13 cute animals for iPhone, iPhone Duo and iPad. 200 picture-shaped levels, no timer, no lives, every level winnable. Plays offline."
 ---
 
-# Pet Match: Zoo Animal Puzzle
+# Cute Animal Games: Tile Match (Pet Match)
 
-**Pet Match: Zoo Animal Puzzle is a free, calm triple tile match game with cute animals for iPhone,
+**Cute Animal Games: Tile Match (Pet Match) is a free, calm triple tile match game with cute animals for iPhone,
 iPhone Duo and iPad. Tap an animal to send it to a tray of 7 slots, and three of the same animal clear. Empty
 the board to win the level. It plays offline, with no Wi-Fi and no account needed, and it has no timer and no lives.**
 
@@ -88,8 +88,8 @@ message, usually within two days.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Pet Match: Zoo Animal Puzzle",
-  "alternateName": "Pet Match",
+  "name": "Cute Animal Games: Tile Match",
+  "alternateName": ["Pet Match", "Pet Match: Zoo Animal Puzzle"],
   "description": "A free, calm triple tile match puzzle with 13 cute animals. Tap animals into a tray of 7, match three of a kind and clear the board. 200 picture-shaped levels, every level winnable, no timer, no lives. Plays offline, no account needed.",
   "image": "https://stanislau-malchanau.github.io/pet-match/img/icon.png",
   "screenshot": ["https://stanislau-malchanau.github.io/pet-match/img/level-heart.jpg", "https://stanislau-malchanau.github.io/pet-match/img/match-three.jpg", "https://stanislau-malchanau.github.io/pet-match/img/level-wave.jpg", "https://stanislau-malchanau.github.io/pet-match/img/shuffle.jpg"],

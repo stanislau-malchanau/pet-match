@@ -1,12 +1,12 @@
 ---
-title: "Pet Match: Juegos de Animales"
+title: "Juegos de Mascotas y Animales"
 description: "Juego de fichas triple match gratis y tranquilo con 13 animales tiernos para iPhone, iPhone Duo y iPad. 200 niveles con forma de dibujo, sin tiempo ni vidas, todos superables. Funciona sin internet."
 lang: es
 ---
 
-# Pet Match: Juegos de Animales
+# Juegos de Mascotas y Animales
 
-**Pet Match: Juegos de Animales es un juego de fichas triple match gratis y tranquilo, con animales tiernos, para iPhone, iPhone Duo y iPad. Toca un animal para enviarlo a una bandeja de 7 casillas; tres animales iguales desaparecen. Vacía el tablero para ganar el nivel. Funciona sin internet, sin wifi y sin cuenta, y no tiene tiempo límite ni vidas.**
+**Juegos de Mascotas y Animales (Pet Match) es un juego de fichas triple match gratis y tranquilo, con animales tiernos, para iPhone, iPhone Duo y iPad. Toca un animal para enviarlo a una bandeja de 7 casillas; tres animales iguales desaparecen. Vacía el tablero para ganar el nivel. Funciona sin internet, sin wifi y sin cuenta, y no tiene tiempo límite ni vidas.**
 
 [Descargar Pet Match en el App Store](https://apps.apple.com/app/id6738354347)
 
@@ -72,9 +72,10 @@ Para quien quiera un puzle tranquilo para un descanso corto, un trayecto o un vu
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Pet Match: Juegos de Animales",
+  "name": "Juegos de Mascotas y Animales",
   "alternateName": [
     "Pet Match",
+    "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],
   "description": "Juego de fichas triple match gratis y tranquilo con 13 animales tiernos para iPhone, iPhone Duo y iPad. 200 niveles con forma de dibujo, sin tiempo ni vidas, todos superables. Funciona sin internet.",
