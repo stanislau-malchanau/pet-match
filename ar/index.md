@@ -79,6 +79,7 @@ lang: ar
   "name": "ألعاب حيوانات: حديقة الحيوان",
   "alternateName": [
     "Pet Match",
+    "Animal Match: Cute Zoo Puzzle",
     "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],

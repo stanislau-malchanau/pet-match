@@ -75,6 +75,7 @@ lang: zh-hant
   "name": "動物消除益智遊戲: 萌寵三消",
   "alternateName": [
     "Pet Match",
+    "Animal Match: Cute Zoo Puzzle",
     "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],

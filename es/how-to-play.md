@@ -6,7 +6,7 @@ lang: es
 
 # Cómo jugar a Pet Match
 
-**Juegos de Mascotas y Animales (Pet Match) es un juego de fichas triple match. Tocas burbujas de animales para llevarlas a una bandeja de 7 casillas, tres animales iguales desaparecen y ganas cuando el tablero queda vacío. No hay tiempo límite ni vidas: si la bandeja se llena, simplemente repites el nivel.**
+**Tile Match: Juegos de Animales (Pet Match) es un juego de fichas triple match. Tocas burbujas de animales para llevarlas a una bandeja de 7 casillas, tres animales iguales desaparecen y ganas cuando el tablero queda vacío. No hay tiempo límite ni vidas: si la bandeja se llena, simplemente repites el nivel.**
 
 [Descargar Pet Match en el App Store](https://apps.apple.com/app/id6738354347)
 
