@@ -75,6 +75,7 @@ lang: hi
   "name": "जानवर पज़ल गेम: चिड़ियाघर",
   "alternateName": [
     "Pet Match",
+    "Animal Match: Cute Zoo Puzzle",
     "Cute Animal Games: Tile Match",
     "Pet Match: Zoo Animal Puzzle"
   ],

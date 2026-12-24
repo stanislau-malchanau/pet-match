@@ -5,7 +5,7 @@ description: "Pet Match has 200 levels drawn as pictures: a cat face, a fish, an
 
 # Pet Match levels
 
-**Cute Animal Games: Tile Match (Pet Match) has 200 levels, and every level is a picture made of animal bubbles: a cat
+**Animal Match: Cute Zoo Puzzle (Pet Match) has 200 levels, and every level is a picture made of animal bubbles: a cat
 face, a fish, an owl, a cupcake, a rocket, a teddy bear and 136 more shapes. Every level has been checked by a
 solver and can be won without boosters. After level 200, levels 101 to 200 come back with the animals mixed in a new way.**
 
